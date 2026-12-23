@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>OrchardIQ</title>
+<meta name="claude:search" content="OrchardIQ is an orchard record app for apple growers. Users register orchards, log frost, snow, damage and harvest observations, compare years and blocks, and download reports.">
+<meta name="theme-color" content="#12382a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Main"></nav>
+<header>
+  <div class="brand"><b>OrchardIQ</b><small>Chillai Kalan Idea Challenge 2026</small></div>
+  <select id="orchard" aria-label="Active orchard"></select>
+  <button class="icon" id="soundBtn" aria-label="Sound settings" aria-expanded="false">🔊</button>
+  <div id="panel" hidden>
+    <label>Interface sounds <input type="checkbox" id="soundOn"></label>
+    <label>Volume <input type="range" id="vol" min="0" max="1" step="0.1"></label>
+  </div>
+</header>
+<main id="main" tabindex="-1"><p>Loading OrchardIQ…</p></main>
+<footer>
+  <div><b>OrchardIQ</b><p>Every Orchard Has a Memory.<br>Chillai Kalan Idea Challenge 2026<br>Agriculture &amp; Horticulture</p></div>
+  <address><b>Dr. Mateen Yousuf</b><br>Teacher<br>School Education Department Kashmir<br>GGHSS Khanyar</address>
+</footer>
+<div id="toast" role="status" hidden></div>
+<noscript>OrchardIQ needs JavaScript.</noscript>
+<script src="app.js"></script>
+</body>
+</html>
